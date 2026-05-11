@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Assistente de Autonomia Cognitiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Assistente de Autonomia Cognitiva</h1>
+
+    <p>
+      Digite uma tarefa escolar e a IA irá organizar em pequenas etapas.
+    </p>
+
+    <textarea
+      id="tarefa"
+      placeholder="Ex: Fazer um trabalho sobre Revolução Industrial"
+    ></textarea>
+
+    <button onclick="gerarPlano()">
+      Organizar Tarefa
+    </button>
+
+    <div id="resultado"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
