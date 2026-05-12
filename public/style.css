@@ -25,7 +25,7 @@ body {
 
 header {
   text-align: center;
-  background: #2563eb;
+  background: 	#D8BFD8;
   color: white;
   padding: 25px;
   border-radius: 20px;
@@ -55,7 +55,7 @@ header p {
 
 .frase {
   min-height: 70px;
-  border: 3px dashed #93c5fd;
+  border: 3px dashed	#D8BFD8;
   border-radius: 15px;
   padding: 15px;
   font-size: 24px;
@@ -74,7 +74,7 @@ header p {
   border: none;
   padding: 14px 20px;
   border-radius: 12px;
-  background: #2563eb;
+  background: 	#D8BFD8;
   color: white;
   font-size: 17px;
   cursor: pointer;
@@ -83,7 +83,7 @@ header p {
 
 .acoes button:hover,
 .categorias button:hover {
-  background: #1d4ed8;
+  background: 	#D8BFD8;
   transform: scale(1.03);
 }
 
@@ -118,7 +118,7 @@ header p {
 }
 
 .card .icone {
-  font-size: 40px;
+  font-size: 0px;
   margin-bottom: 10px;
 }
 

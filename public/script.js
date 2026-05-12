@@ -5,26 +5,25 @@ let frase = [];
 
 const categorias = {
   necessidades: [
-    { texto: "Eu quero água", imagem: "img/agua.png" },
-    { texto: "Eu quero comer", imagem: "img/comida.png" },
-    { texto: "Quero ir ao banheiro", imagem: "img/banheiro.png" },
-    { texto: "Estou cansado", imagem: "img/cansado.png" },
-    { texto: "Preciso de ajuda", imagem: "img/ajuda.png" },
-    { texto: "Quero descansar", imagem: "img/descansar.png" }
+    { texto: "Eu quero água", imagem: "/img/agua.png" },
+    { texto: "Eu quero comer", imagem: "/img/fome.png" },
+    { texto: "Estou cansado", imagem: "/img/cansado.png" },
+    { texto: "Preciso de ajuda", imagem: "/img/ntobem.png" },
+    { texto: "Quero descansar", imagem: "/img/descansar.png" }
   ],
 
   sentimentos: [
-    { texto: "Estou feliz", imagem: "img/feliz.png" },
-    { texto: "Estou triste", imagem: "img/triste.png" },
-    { texto: "Estou com medo", imagem: "img/medo.png" },
-    { texto: "Estou bravo", imagem: "img/bravo.png" }
+    { texto: "Estou feliz", imagem: "/img/feliz.png" },
+    { texto: "Estou triste", imagem: "/img/triste.png" },
+    { texto: "Estou com medo", imagem: "/img/medo.png" },
+    { texto: "Estou bravo", imagem: "/img/bravo.png" }
   ],
 
   escola: [
-    { texto: "Não entendi", imagem: "img/duvida.png" },
-    { texto: "Pode repetir?", imagem: "img/repetir.png" },
-    { texto: "Quero responder", imagem: "img/responder.png" },
-    { texto: "Terminei a atividade", imagem: "img/check.png" }
+    { texto: "Não entendi", imagem: "/img/naoentendi.png" },
+    { texto: "Pode repetir?", imagem: "/img/repetir.png" },
+    { texto: "Quero responder", imagem: "/img/responder.png" },
+    { texto: "Terminei a atividade", imagem: "/img/check.png" }
   ]
 };
 
