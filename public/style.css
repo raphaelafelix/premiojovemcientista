@@ -1,53 +1,138 @@
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
+* {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.imagem-card {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+body {
+  background: #eef5ff;
+  color: #1f2937;
 }
 
 .container {
-  max-width: 700px;
-  margin: 40px auto;
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
-}
-
-h1 {
-  color: #2b4c7e;
-}
-
-textarea {
-  width: 100%;
-  height: 140px;
-  padding: 12px;
-  font-size: 16px;
-  margin-top: 15px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
-  resize: none;
-}
-
-button {
-  margin-top: 20px;
-  padding: 12px 20px;
-  border: none;
-  background: #2b4c7e;
-  color: white;
-  font-size: 16px;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #1f3659;
-}
-
-#resultado {
-  margin-top: 30px;
-  background: #eef4ff;
+  max-width: 1000px;
+  margin: auto;
   padding: 20px;
-  border-radius: 10px;
-  white-space: pre-wrap;
+}
+
+header {
+  text-align: center;
+  background: #2563eb;
+  color: white;
+  padding: 25px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 36px;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+.painel-texto {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.painel-texto h2 {
+  margin-bottom: 10px;
+}
+
+.frase {
+  min-height: 70px;
+  border: 3px dashed #93c5fd;
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 24px;
+  background: #f8fafc;
+  margin-bottom: 15px;
+}
+
+.acoes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.acoes button,
+.categorias button {
+  border: none;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.acoes button:hover,
+.categorias button:hover {
+  background: #1d4ed8;
+  transform: scale(1.03);
+}
+
+.categorias {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.botoes-comunicacao {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  border: 3px solid #bfdbfe;
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  background: #dbeafe;
+  transform: translateY(-5px);
+}
+
+.card .icone {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.card .texto {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  .frase {
+    font-size: 20px;
+  }
 }

@@ -1,34 +1,39 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>Assistente de Autonomia Cognitiva</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAA Inteligente</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <main class="container">
+    <header>
+      <h1>CAA Inteligente</h1>
+      <p>Comunicação Aumentativa e Alternativa com apoio de IA</p>
+    </header>
 
-  <div class="container">
+    <section class="painel-texto">
+      <h2>Minha frase:</h2>
+      <div id="frase" class="frase"></div>
 
-    <h1>Assistente de Autonomia Cognitiva</h1>
+      <div class="acoes">
+        <button onclick="falarFrase()" img>🔊 Falar</button>
+        <button onclick="apagarUltima()">⌫ Apagar</button>
+        <button onclick="limparFrase()">🗑 Limpar</button>
+      </div>
+    </section>
 
-    <p>
-      Digite uma tarefa escolar e a IA irá organizar em pequenas etapas.
-    </p>
+    <section class="categorias">
+      <button onclick="mostrarCategoria('necessidades')">Necessidades</button>
+      <button onclick="mostrarCategoria('sentimentos')">Sentimentos</button>
+      <button onclick="mostrarCategoria('escola')">Escola</button>
+      <button onclick="mostrarCategoria('respostas')">Respostas</button>
+    </section>
 
-    <textarea
-      id="tarefa"
-      placeholder="Ex: Fazer um trabalho sobre Revolução Industrial"
-    ></textarea>
-
-    <button onclick="gerarPlano()">
-      Organizar Tarefa
-    </button>
-
-    <div id="resultado"></div>
-
-  </div>
+    <section id="botoes" class="botoes-comunicacao"></section>
+  </main>
 
   <script src="script.js"></script>
-
 </body>
 </html>
